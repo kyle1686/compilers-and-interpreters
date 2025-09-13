@@ -1,0 +1,61 @@
+Pelipper @ Choice Specs  
+Ability: Drizzle  
+Tera Type: Ground  
+EVs: 120 HP / 252 SpA / 136 Spe  
+Modest Nature  
+- Surf  
+- Hurricane  
+- Ice Beam  
+- U-turn  
+
+Barraskewda @ Choice Band  
+Ability: Swift Swim  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Liquidation  
+- Close Combat  
+- Psychic Fangs  
+- Aqua Jet  
+
+Garganacl @ Leftovers  
+Ability: Purifying Salt  
+Tera Type: Fairy  
+EVs: 252 HP / 156 Def / 100 SpD  
+Impish Nature  
+- Curse  
+- Salt Cure  
+- Recover  
+- Earthquake  
+
+Iron Treads @ Booster Energy  
+Ability: Quark Drive  
+Tera Type: Flying  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Earthquake  
+- Rapid Spin  
+- Knock Off  
+
+Kingambit @ Leftovers  
+Ability: Supreme Overlord  
+Tera Type: Flying  
+EVs: 108 HP / 252 Atk / 148 Spe  
+Adamant Nature  
+- Swords Dance  
+- Low Kick  
+- Sucker Punch  
+- Iron Head  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+Tera Type: Water  
+EVs: 252 HP / 104 Def / 152 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Roost  
+- Volt Switch  
+- Hurricane  
+- Thunder Wave  
